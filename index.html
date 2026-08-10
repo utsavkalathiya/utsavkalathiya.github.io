@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utsav Kalathiya | DevOps Engineer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Devicon Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-bracket">&lt;</span>Utsav<span class="logo-accent">.DevOps</span><span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                    <i class="fa-solid me fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> Available for Cloud & DevOps Opportunities
+                    </div>
+                    <h1>Hi, I'm <span class="gradient-text">Utsav Kalathiya</span></h1>
+                    <h2>I am a <span class="role-text">DevOps Engineer</span></h2>
+                    <p class="tagline">
+                        I build <span id="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                        <!-- TODO: Add your resume file path to /assets/resume.pdf -->
+                        <a href="assets/resume.pdf" class="btn btn-secondary" target="_blank" download>
+                            <i class="fa-solid fa-file-arrow-down"></i> Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">pipeline.yml</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="code-keyword">name:</span> Deploy Infrastructure</p>
+                            <p><span class="code-keyword">on:</span> [push]</p>
+                            <p><span class="code-keyword">jobs:</span></p>
+                            <p class="indent-1"><span class="code-property">build-and-deploy:</span></p>
+                            <p class="indent-2"><span class="code-keyword">runs-on:</span> ubuntu-latest</p>
+                            <p class="indent-2"><span class="code-keyword">steps:</span></p>
+                            <p class="indent-3">- <span class="code-function">uses:</span> actions/checkout@v3</p>
+                            <p class="indent-3">- <span class="code-function">name:</span> Terraform Init & Apply</p>
+                            <p class="indent-4"><span class="code-string">run: terraform apply -auto-approve</span></p>
+                            <p class="indent-3">- <span class="code-function">name:</span> Deploy to Kubernetes</p>
+                            <p class="indent-4"><span class="code-string">run: kubectl apply -f k8s/</span></p>
+                            <p class="code-success"><i class="fa-solid fa-check"></i> Status: Success (99.95% SLA)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pipeline-connector"></div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-number">01.</span> About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am a <strong>DevOps and Cloud Engineer</strong> based in Toronto, ON, passionate about automating continuous deployment pipelines, managing multi-cloud infrastructure, and reducing system outage recovery times.
+                        </p>
+                        <p>
+                            With hands-on experience provisioning infrastructure as code (IaC) via Terraform and orchestrating Kubernetes workloads, I bridge the gap between development and operations. My automation-first mindset focuses on building resilient systems that cut manual work and maintain enterprise security standards.
+                        </p>
+                        <div class="quick-facts">
+                            <div class="fact-card">
+                                <h3>3+</h3>
+                                <p>Years Tech Experience</p>
+                            </div>
+                            <div class="fact-card">
+                                <h3>99.95%</h3>
+                                <p>Uptime Managed</p>
+                            </div>
+                            <div class="fact-card">
+                                <h3>30%</h3>
+                                <p>Security Risk Reduction</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <div class="profile-frame">
+                            <!-- TODO: Replace with your actual photo path in /assets/images/profile.jpg -->
+                            <div class="profile-placeholder">
+                                <i class="fa-solid fa-user-gear"></i>
+                            </div>
+                        </div>
+                        <div class="location-badge">
+                            <i class="fa-solid fa-location-dot"></i> Toronto, ON, Canada
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pipeline-connector"></div>
+        </section>
+
+        <!-- Skills / Tech Stack Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-number">02.</span> Tech Stack & Skills</h2>
+                <div class="skills-grid">
+                    
+                    <div class="skill-category">
+                        <h3><i class="fa-solid fa-cloud"></i> Cloud & IaC</h3>
+                        <div class="badges-wrapper">
+                            <div class="skill-badge" data-tooltip="Amazon Web Services"><i class="devicon-amazonwebservices-original colored"></i> AWS</div>
+                            <div class="skill-badge" data-tooltip="Microsoft Azure"><i class="devicon-azure-plain colored"></i> Azure</div>
+                            <div class="skill-badge" data-tooltip="Google Cloud Platform"><i class="devicon-googlecloud-plain colored"></i> GCP</div>
+                            <div class="skill-badge" data-tooltip="Infrastructure as Code"><i class="devicon-terraform-plain colored"></i> Terraform</div>
+                            <div class="skill-badge" data-tooltip="Configuration Management"><i class="devicon-ansible-plain colored"></i> Ansible</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3><i class="fa-solid fa-boxes-stacked"></i> Containers & CI/CD</h3>
+                        <div class="badges-wrapper">
+                            <div class="skill-badge" data-tooltip="Containerization"><i class="devicon-docker-plain colored"></i> Docker</div>
+                            <div class="skill-badge" data-tooltip="Orchestration"><i class="devicon-kubernetes-plain colored"></i> Kubernetes</div>
+                            <div class="skill-badge" data-tooltip="Package Manager"><i class="devicon-helm-original colored"></i> Helm</div>
+                            <div class="skill-badge" data-tooltip="GitOps"><i class="devicon-argocd-plain colored"></i> Argo CD</div>
+                            <div class="skill-badge" data-tooltip="Automated Workflows"><i class="devicon-github-original"></i> GitHub Actions</div>
+                            <div class="skill-badge" data-tooltip="Continuous Integration"><i class="devicon-jenkins-line colored"></i> Jenkins</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3><i class="fa-solid fa-chart-line"></i> Monitoring & Security</h3>
+                        <div class="badges-wrapper">
+                            <div class="skill-badge" data-tooltip="Time Series Metrics"><i class="devicon-prometheus-original colored"></i> Prometheus</div>
+                            <div class="skill-badge" data-tooltip="Visualization Dashboards"><i class="devicon-grafana-original colored"></i> Grafana</div>
+                            <div class="skill-badge" data-tooltip="Code Quality & Security"><i class="devicon-sonarqube-plain colored"></i> SonarQube</div>
+                            <div class="skill-badge" data-tooltip="App Security">SAST / DAST</div>
+                            <div class="skill-badge" data-tooltip="Compliance">Policy-as-Code</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3><i class="fa-solid fa-code"></i> Scripting & Web</h3>
+                        <div class="badges-wrapper">
+                            <div class="skill-badge" data-tooltip="Automation Scripting"><i class="devicon-python-plain colored"></i> Python</div>
+                            <div class="skill-badge" data-tooltip="Linux Shell Scripting"><i class="devicon-bash-plain"></i> Bash</div>
+                            <div class="skill-badge" data-tooltip="Windows Automation"><i class="devicon-powershell-plain colored"></i> PowerShell</div>
+                            <div class="skill-badge" data-tooltip="Web Development"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
+                            <div class="skill-badge" data-tooltip="Version Control"><i class="devicon-git-plain colored"></i> Git</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="pipeline-connector"></div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-number">03.</span> Work Experience</h2>
+                <div class="timeline">
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>DevOps Engineer</h3>
+                                <span class="timeline-company">Escrow Infotech (India)</span>
+                                <span class="timeline-date">Sep 2022 – Aug 2023</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Provisioned multi-cloud infrastructure (Azure, AWS, GCP) using Terraform, handling 50K+ daily requests at 99.95% SLA.</li>
+                                <li>Built CI/CD pipelines with GitHub Actions and managed production Kubernetes (EKS) clusters, reducing deployment times from 45 to 10 minutes.</li>
+                                <li>Defined SLAs/SLOs and automated incident response workflows, cutting MTTR from 45 to 15 minutes.</li>
+                                <li>Integrated SAST/DAST scanning and policy-as-code checks into deployment pipelines, dropping critical security findings by 30%.</li>
+                                <li>Automated operational tasks via Python & Bash scripts; configured Prometheus/Grafana for real-time anomaly alerts.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Cloud Engineer - Intern</h3>
+                                <span class="timeline-company">Escrow Infotech (India)</span>
+                                <span class="timeline-date">May 2022 – Aug 2022</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Cut manual deployment effort by ~50% by building CI/CD pipelines for containerized apps on AWS ECS/EKS.</li>
+                                <li>Authored Infrastructure as Code (IaC) templates using Terraform and CloudFormation.</li>
+                                <li>Configured VPCs, subnets, and cloud security architecture to support high availability.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="pipeline-connector"></div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-number">04.</span> Featured Projects</h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-regular fa-folder-open project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/utsavkalathiya" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3>Automated Observability Infrastructure</h3>
+                        <p>Designed real-time monitoring workflows for metrics, logs, and network traces. Integrated custom alerting thresholds in Grafana to proactively detect outages before end-user impact.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Prometheus</span>
+                            <span>Grafana</span>
+                            <span>Linux</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-regular fa-folder-open project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/utsavkalathiya" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3>GitOps Kubernetes Pipeline</h3>
+                        <p>Automated application deployments to Kubernetes clusters using Argo CD. Written reusable Helm charts and Terraform modules to standardize deployments and reduce configuration drift by 90%.</p>
+                        <div class="project-tech">
+                            <span>Terraform</span>
+                            <span>Kubernetes</span>
+                            <span>Helm</span>
+                            <span>Argo CD</span>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-regular fa-folder-open project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/utsavkalathiya" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3>Automated Test & Security Pipeline</h3>
+                        <p>Built a continuous deployment pipeline with integrated policy-as-code vulnerability scanning to enforce platform identity management and security compliance.</p>
+                        <div class="project-tech">
+                            <span>GitHub Actions</span>
+                            <span>AWS ECS</span>
+                            <span>ECR</span>
+                            <span>Policy-as-Code</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="pipeline-connector"></div>
+        </section>
+
+        
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-number">05.</span> Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <p class="contact-intro">
+                        Whether you want to discuss cloud infrastructure, ask about my project implementations, or explore open opportunities, feel free to reach out!
+                    </p>
+                    
+                    <div class="contact-buttons">
+                        <a href="mailto:utsavkalathiya811@gmail.com" class="btn btn-primary btn-lg">
+                            <i class="fa-regular fa-envelope"></i> Say Hello
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/utsavkalathiya/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/utsavkalathiya" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:utsavkalathiya811@gmail.com" aria-label="Email"><i class="fa-solid fa-at"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>Designed & Built by <strong>Utsav Kalathiya</strong></p>
+            <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
